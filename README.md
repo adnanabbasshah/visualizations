@@ -43,10 +43,12 @@ Click a picture to see how the film was made, the data behind it and its limits.
 
 ## More with code
 
-- [Animated wind map of Pakistan](https://github.com/adnanabbasshah/Animated-Wind-Map-using-R)
-- [Land surface temperature trend animation](https://github.com/adnanabbasshah/Land-surface-Temperature-trend-animation)
-- [Bivariate climate map](https://github.com/adnanabbasshah/Bivariate-Map-)
-- [Download land cover data for any location](https://github.com/adnanabbasshah/Download-Landcover-Data-for-Any-Location)
+- [Animated wind map of Pakistan](https://github.com/adnanabbasshah/pakistan-wind-animation)
+- [Land surface temperature in Jhang](https://github.com/adnanabbasshah/jhang-land-surface-temperature)
+- [Bivariate climate map](https://github.com/adnanabbasshah/pakistan-bivariate-climate-map)
+- [Download land cover data for any location](https://github.com/adnanabbasshah/landcover-downloader)
+- [Mangroves from Karachi to Keti Bandar](https://github.com/adnanabbasshah/karachi-mangrove-map)
+- [Earth Engine notebooks: lake monitoring](https://github.com/adnanabbasshah/earth-engine-notebooks)
 
 ## Use
 
