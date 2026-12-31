@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/sindh-flood-2022-radar-map/"><img src="preview.webp" width="400" alt="A Sea in Sindh, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/sindh-flood-2022-radar-map/) · [Small video](film.mp4) · 35 seconds · Python
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/sindh-flood-2022-radar-map/) · [Download a small copy](film.mp4) · 35 seconds · Python
 
 ## What it shows
 

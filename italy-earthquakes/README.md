@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/italy-earthquakes-1985-2026-map/"><img src="preview.webp" width="400" alt="The Ground Beneath Italy, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/italy-earthquakes-1985-2026-map/) · [Small video](film.mp4) · 55 seconds · Python
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/italy-earthquakes-1985-2026-map/) · [Download a small copy](film.mp4) · 55 seconds · Python
 
 ## What it shows
 

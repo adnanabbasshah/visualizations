@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/indus-river-hunza-to-delta-satellite/"><img src="preview.webp" width="400" alt="Indus: One River, From Mountains to Sea, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/indus-river-hunza-to-delta-satellite/) · [Small video](film.mp4) · 47 seconds · Python
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/indus-river-hunza-to-delta-satellite/) · [Download a small copy](film.mp4) · 47 seconds · Python
 
 ## What it shows
 

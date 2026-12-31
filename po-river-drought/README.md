@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/po-river-drought-2022-satellite/"><img src="preview.webp" width="400" alt="Thirst, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/po-river-drought-2022-satellite/) · [Small video](film.mp4) · 31 seconds · Python
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/po-river-drought-2022-satellite/) · [Download a small copy](film.mp4) · 31 seconds · Python
 
 ## What it shows
 

@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/koonj-demoiselle-crane-migration-pakistan/"><img src="preview.webp" width="400" alt="Koonj, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/koonj-demoiselle-crane-migration-pakistan/) · [Small video](film.mp4) · 34 seconds · Python
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/koonj-demoiselle-crane-migration-pakistan/) · [Download a small copy](film.mp4) · 34 seconds · Python
 
 ## What it shows
 

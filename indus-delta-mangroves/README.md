@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/"><img src="preview.webp" width="400" alt="The Rings of a Forest, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/) · [Small video](film.mp4) · 36 seconds · Python, Blender
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/) · [Download a small copy](film.mp4) · 36 seconds · Python, Blender
 
 ## What it shows
 

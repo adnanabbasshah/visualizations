@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/po-valley-air-pollution-december-2026/"><img src="preview.webp" width="400" alt="The Bowl, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/po-valley-air-pollution-december-2026/) · [Small video](film.mp4) · 17 seconds · Python
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/po-valley-air-pollution-december-2026/) · [Download a small copy](film.mp4) · 17 seconds · Python
 
 ## What it shows
 

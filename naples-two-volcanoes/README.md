@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://adnanabbasshah.netlify.app/films/naples-vesuvius-campi-flegrei-map/"><img src="preview.webp" width="400" alt="Napoli: A City Between Two Volcanoes, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/naples-vesuvius-campi-flegrei-map/) · [Small video](film.mp4) · 52 seconds · Python, Blender
+[Watch the full film with sound](https://adnanabbasshah.netlify.app/films/naples-vesuvius-campi-flegrei-map/) · [Download a small copy](film.mp4) · 52 seconds · Python, Blender
 
 ## What it shows
 
