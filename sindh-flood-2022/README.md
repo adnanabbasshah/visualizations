@@ -2,9 +2,9 @@
 
 **The 2022 flood seen by radar**
 
-[![A Sea in Sindh](cover.jpg)](https://adnanabbasshah.netlify.app/films/sindh-flood-2022-radar-map/)
+<p align="center"><a href="https://adnanabbasshah.netlify.app/films/sindh-flood-2022-radar-map/"><img src="preview.webp" width="400" alt="A Sea in Sindh, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/sindh-flood-2022-radar-map/) · 35 seconds · Python
+[Watch the film](https://adnanabbasshah.netlify.app/films/sindh-flood-2022-radar-map/) · [Small video](film.mp4) · 35 seconds · Python
 
 ## What it shows
 
@@ -16,7 +16,7 @@ Cloud hid most of the flood from ordinary satellite photos, so I used radar, whi
 |---|---|---|
 | ![Still 1](still-1.jpg) | ![Still 2](still-2.jpg) | ![Still 3](still-3.jpg) |
 
-## How to make it
+## How it was made, step by step
 
 1. Get Sentinel-1 RTC images (VV) of one orbit from the Microsoft Planetary Computer.
 2. Make a dry reference from the median of three passes between April and June 2022.
@@ -44,5 +44,7 @@ Cloud hid most of the flood from ordinary satellite photos, so I used radar, whi
 - The areas are for this radar strip, not for all of Sindh.
 
 <sub>Contains modified Copernicus Sentinel data 2021, 2022 and 2023.</sub>
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 [Back to all visualizations](../README.md)

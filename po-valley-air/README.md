@@ -2,9 +2,9 @@
 
 **How winter air is trapped below the Alps**
 
-[![The Bowl](cover.jpg)](https://adnanabbasshah.netlify.app/films/po-valley-air-pollution-december-2026/)
+<p align="center"><a href="https://adnanabbasshah.netlify.app/films/po-valley-air-pollution-december-2026/"><img src="preview.webp" width="400" alt="The Bowl, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/po-valley-air-pollution-december-2026/) · 17 seconds · Python
+[Watch the film](https://adnanabbasshah.netlify.app/films/po-valley-air-pollution-december-2026/) · [Small video](film.mp4) · 17 seconds · Python
 
 ## What it shows
 
@@ -16,7 +16,7 @@ The valley has mountains on three sides. On still winter days dirty air stays th
 |---|---|---|
 | ![Still 1](still-1.jpg) | ![Still 2](still-2.jpg) | ![Still 3](still-3.jpg) |
 
-## How to make it
+## How it was made, step by step
 
 1. Get hourly PM2.5 from the CAMS European model.
 2. Build the terrain from open height tiles and colour the ground with a VIIRS image.
@@ -33,5 +33,7 @@ The valley has mountains on three sides. On still winter days dirty air stays th
 
 - The numbers come from a model, not from street sensors.
 - Heights are stretched 3.4 times and the thickness of the haze is drawn for effect.
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 [Back to all visualizations](../README.md)

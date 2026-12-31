@@ -2,9 +2,9 @@
 
 **A flight from Capri to Vesuvius and Campi Flegrei**
 
-[![Napoli: A City Between Two Volcanoes](cover.jpg)](https://adnanabbasshah.netlify.app/films/naples-vesuvius-campi-flegrei-map/)
+<p align="center"><a href="https://adnanabbasshah.netlify.app/films/naples-vesuvius-campi-flegrei-map/"><img src="preview.webp" width="400" alt="Napoli: A City Between Two Volcanoes, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/naples-vesuvius-campi-flegrei-map/) · 52 seconds · Python, Blender
+[Watch the film](https://adnanabbasshah.netlify.app/films/naples-vesuvius-campi-flegrei-map/) · [Small video](film.mp4) · 52 seconds · Python, Blender
 
 ## What it shows
 
@@ -16,7 +16,7 @@ Vesuvius last erupted in 1944. Campi Flegrei, west of the city, is a wide field 
 |---|---|---|
 | ![Still 1](still-1.jpg) | ![Still 2](still-2.jpg) | ![Still 3](still-3.jpg) |
 
-## How to make it
+## How it was made, step by step
 
 1. Take the Copernicus height model for the land and EMODnet depths for the sea.
 2. Lay a cloud-free Sentinel-2 image from 15 July 2026 over the terrain.
@@ -39,5 +39,7 @@ Vesuvius last erupted in 1944. Campi Flegrei, west of the city, is a wide field 
 - This is not a hazard map or a forecast.
 
 <sub>Contains modified Copernicus Sentinel data 2026. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</sub>
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 [Back to all visualizations](../README.md)

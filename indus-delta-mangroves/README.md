@@ -2,9 +2,9 @@
 
 **Mangroves of the Indus delta, 1988 to 2026**
 
-[![The Rings of a Forest](cover.jpg)](https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/)
+<p align="center"><a href="https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/"><img src="preview.webp" width="400" alt="The Rings of a Forest, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/) · 36 seconds · Python, Blender
+[Watch the film](https://adnanabbasshah.netlify.app/films/indus-delta-mangroves-1988-2026-landsat/) · [Small video](film.mp4) · 36 seconds · Python, Blender
 
 ## What it shows
 
@@ -16,7 +16,7 @@ Each colour is the season the trees were first seen. Dark green is the old fores
 |---|---|---|
 | ![Still 1](still-1.jpg) | ![Still 2](still-2.jpg) | ![Still 3](still-3.jpg) |
 
-## How to make it
+## How it was made, step by step
 
 1. Collect Landsat Collection 2 Level 2 scenes for each dry season, 25 October to 10 March, with less than 15% cloud. I used the open Microsoft Planetary Computer catalogue.
 2. Take the median of the scenes, so each season gives one clean image.
@@ -34,5 +34,7 @@ Each colour is the season the trees were first seen. Dark green is the old fores
 - This is my own estimate for the western part of the delta, not an official area.
 - The height shows age. It is not the real height of the trees.
 - The 2026 season was not finished when I made the film.
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 [Back to all visualizations](../README.md)

@@ -2,9 +2,9 @@
 
 **Lahore's smog from space**
 
-[![Burning Season](cover.jpg)](https://adnanabbasshah.netlify.app/films/lahore-smog-2026-satellite/)
+<p align="center"><a href="https://adnanabbasshah.netlify.app/films/lahore-smog-2026-satellite/"><img src="preview.webp" width="400" alt="Burning Season, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/lahore-smog-2026-satellite/) · 34 seconds · Python
+[Watch the film](https://adnanabbasshah.netlify.app/films/lahore-smog-2026-satellite/) · [Small video](film.mp4) · 34 seconds · Python
 
 ## What it shows
 
@@ -16,7 +16,7 @@ On 2 November 2026 Lahore's sensors averaged 275 µg/m³ of PM2.5. The WHO daily
 |---|---|---|
 | ![Still 1](still-1.jpg) | ![Still 2](still-2.jpg) | ![Still 3](still-3.jpg) |
 
-## How to make it
+## How it was made, step by step
 
 1. Take one VIIRS photo and the VIIRS fire detections for each day from NASA Worldview.
 2. Draw the wind from ERA5, smoothed over a day.
@@ -33,5 +33,7 @@ On 2 November 2026 Lahore's sensors averaged 275 µg/m³ of PM2.5. The WHO daily
 
 - The film cannot say how much each source adds. Cars, factories and brick kilns matter too.
 - Low-cost sensors often read too high in heavy smog.
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 [Back to all visualizations](../README.md)

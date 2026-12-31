@@ -2,9 +2,9 @@
 
 **Hunza, Sindh and the delta**
 
-[![Indus: One River, From Mountains to Sea](cover.jpg)](https://adnanabbasshah.netlify.app/films/indus-river-hunza-to-delta-satellite/)
+<p align="center"><a href="https://adnanabbasshah.netlify.app/films/indus-river-hunza-to-delta-satellite/"><img src="preview.webp" width="400" alt="Indus: One River, From Mountains to Sea, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/indus-river-hunza-to-delta-satellite/) · 47 seconds · Python
+[Watch the film](https://adnanabbasshah.netlify.app/films/indus-river-hunza-to-delta-satellite/) · [Small video](film.mp4) · 47 seconds · Python
 
 ## What it shows
 
@@ -16,7 +16,7 @@ The Shispare glacier pushed about 1.5 km down its valley by July 2019, and its i
 |---|---|---|
 | ![Still 1](still-1.jpg) | ![Still 2](still-2.jpg) | ![Still 3](still-3.jpg) |
 
-## How to make it
+## How it was made, step by step
 
 1. Hunza: take Sentinel-2 images of the glacier for 2018 and 2019, trace the ice edge from the image of each date, and lay them over the Copernicus height model.
 2. Sindh: map the flood water from Sentinel-1 radar, one image every 12 days from June to October 2022.
@@ -38,5 +38,7 @@ The Shispare glacier pushed about 1.5 km down its valley by July 2019, and its i
 - The mangrove map shows the pattern of change, not an official area.
 
 <sub>Contains modified Copernicus Sentinel data 2018, 2019 and 2022. Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</sub>
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 [Back to all visualizations](../README.md)

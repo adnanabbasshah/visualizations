@@ -2,9 +2,9 @@
 
 **South over Tibet, home through Pakistan**
 
-[![Koonj](cover.jpg)](https://adnanabbasshah.netlify.app/films/koonj-demoiselle-crane-migration-pakistan/)
+<p align="center"><a href="https://adnanabbasshah.netlify.app/films/koonj-demoiselle-crane-migration-pakistan/"><img src="preview.webp" width="400" alt="Koonj, a short part of the film"></a></p>
 
-[Watch the film](https://adnanabbasshah.netlify.app/films/koonj-demoiselle-crane-migration-pakistan/) · 34 seconds · Python
+[Watch the film](https://adnanabbasshah.netlify.app/films/koonj-demoiselle-crane-migration-pakistan/) · [Small video](film.mp4) · 34 seconds · Python
 
 ## What it shows
 
@@ -16,7 +16,7 @@ Koonj comes up in our folk songs again and again. Where the bird actually goes i
 |---|---|---|
 | ![Still 1](still-1.jpg) | ![Still 2](still-2.jpg) | ![Still 3](still-3.jpg) |
 
-## How to make it
+## How it was made, step by step
 
 1. Download the open GPS tracks from the Movebank Data Repository.
 2. Put every bird on one calendar, as if they all flew in the same year.
@@ -33,5 +33,7 @@ Koonj comes up in our folk songs again and again. Where the bird actually goes i
 
 - A pale bird is an estimate of its place, not a GPS fix.
 - Two of the studies are CC BY-NC 4.0, so this film is for non-commercial use only.
+
+The code and the data files are not public. For questions, [write to me through my portfolio](https://adnanabbasshah.netlify.app).
 
 [Back to all visualizations](../README.md)
