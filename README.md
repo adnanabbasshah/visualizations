@@ -31,6 +31,7 @@ Every picture below is a short part of the real film. Click one to see how it wa
 <table>
 <tr>
 <td width="33%" valign="top"><a href="italy-flood-exposure/README.md"><img src="italy-flood-exposure/preview.jpg" alt="Where floods could reach people in Italy"></a><br><b>Where floods could reach people in Italy</b><br>6.8 million people live in official flood zones. ISPRA and WorldPop.<br><a href="italy-flood-exposure/README.md">Map, data and code</a></td>
+<td width="33%" valign="top"><a href="pakistan-flood-2022-people/README.md"><img src="pakistan-flood-2022-people/preview.jpg" alt="Where the water stayed, Pakistan 2022"></a><br><b>Where the water stayed: Pakistan, 2022</b><br>21.8 million people lived where flood water stood in late August. UNOSAT and WorldPop.<br><a href="pakistan-flood-2022-people/README.md">Map, data and code</a></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://adnanabbasshah.github.io/blog/2026/southwest-heat-dome/"><img src="maps/heatdome.jpg" alt="March 2026 heat dome"></a><br><b>March 2026 heat dome</b><br>Arizona more than 10 °C above the 1991 to 2020 normal. ERA5.</td>

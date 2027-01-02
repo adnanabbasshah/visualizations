@@ -1,0 +1,1 @@
+[("Shahdadkot",67.91,27.85,330,565,"rm",1,True,"The tallest column: 134,800 people"),("Hyderabad",68.37,25.39,640,905,"lm",0,True),("Dera Ismail Khan",70.9,31.83,470,535,"rm",0),("Karachi",67.05,24.95,290,1075,"mm",0),("Lahore",74.34,31.55,850,705,"lm",0),("Nowshera",71.98,34.01,560,425,"rm",0,True)]
